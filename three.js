@@ -1,3 +1,4 @@
+// Array এর মধ্যে সবচেয়ে বড় number বের করা
 let numbers = [12, 45, 23, 67, 34, 89, 54];
 let max = numbers[0];
 for (const number of numbers) {
