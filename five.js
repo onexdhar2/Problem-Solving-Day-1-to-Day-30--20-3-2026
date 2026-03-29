@@ -1,15 +1,12 @@
 // 🧠 Problem: Palindrome Check
 let word = "madam";
-let reverse = "";
+let reversed = "";
 for (let i = word.length - 1; i >= 0; i--) {
-  reverse += word[i];
+  reversed += word[i];
 }
-if (word = reverse) {
-  console.log("palindrome");
+if (word === reversed) {
+  console.log("Palindrome");
 } else {
-  console.log("nonpalindrome");
+  console.log("not palindrome");
 }
-console.log(reverse);
-
-
-
+console.log(reversed);
